@@ -10,9 +10,9 @@ import (
 	"testing"
 
 	"github.com/billhathaway/consistentHash"
+	"github.com/rdkcentral/medley"
+	"github.com/rdkcentral/medley/consistent"
 	"github.com/spaolacci/murmur3"
-	"github.com/xmidt-org/medley"
-	"github.com/xmidt-org/medley/consistent"
 )
 
 type benchmarkCase struct {

@@ -8,8 +8,8 @@ import (
 	"hash/fnv"
 	"io"
 
+	"github.com/rdkcentral/medley/internal"
 	"github.com/spaolacci/murmur3"
-	"github.com/xmidt-org/medley/internal"
 )
 
 // HashResult defines the types of results of hashing supported

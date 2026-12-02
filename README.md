@@ -4,13 +4,16 @@
 
 medley provides hashing logic aimed at distributed hashing.
 
-[![Build Status](https://github.com/xmidt-org/medley/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/medley/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/medley/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/medley?branch=main)
-[![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/medley)](https://goreportcard.com/report/github.com/xmidt-org/medley)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=xmidt-org_medley&metric=alert_status)](https://sonarcloud.io/dashboard?id=xmidt-org_medley)
-[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/medley/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/release/xmidt-org/medley.svg)](CHANGELOG.md)
-[![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/medley)](https://pkg.go.dev/github.com/xmidt-org/medley)
+[![Build Status](https://github.com/rdkcentral/medley/actions/workflows/ci.yml/badge.svg)](https://github.com/rdkcentral/medley/actions/workflows/ci.yml)
+[![Go Report Card](https://goreportcard.com/badge/github.com/rdkcentral/medley)](https://goreportcard.com/report/github.com/rdkcentral/medley)
+[![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/medley/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/release/rdkcentral/medley.svg)](https://github.com/rdkcentral/medley/releases)
+[![GoDoc](https://pkg.go.dev/badge/github.com/rdkcentral/medley)](https://pkg.go.dev/github.com/rdkcentral/medley)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/medley](https://github.com/xmidt-org/medley).
+> The Go module path is now `github.com/rdkcentral/medley`. To migrate, change
+> imports of `github.com/xmidt-org/medley` to `github.com/rdkcentral/medley`.
 
 ## Summary
 
@@ -33,17 +36,17 @@ By participating, you agree to this Code.
 
 ## Install
 
-go get -u github.com/xmidt-org/medley@latest
+go get -u github.com/rdkcentral/medley@latest
 
 ## Overview
 
-Medley is a hashing library that provides some additional functionality on top of the `golang` stdlib package `hash`. Below are some key features of `medley`. See the [godoc](https://pkg.go.dev/github.com/xmidt-org/medley) for more information.
+Medley is a hashing library that provides some additional functionality on top of the `golang` stdlib package `hash`. Below are some key features of `medley`. See the [godoc](https://pkg.go.dev/github.com/rdkcentral/medley) for more information.
 
 ## Key Features
 
 ### Generic medley.Hash interface
 
-Medley adds a [Hash](https://pkg.go.dev/github.com/xmidt-org/medley#Hash) interface that is genericized. This normalizes `hash.Hash32` and `hash.Hash64` in the standard library.
+Medley adds a [Hash](https://pkg.go.dev/github.com/rdkcentral/medley#Hash) interface that is genericized. This normalizes `hash.Hash32` and `hash.Hash64` in the standard library.
 
 ```golang
 // 32-bit hashing
@@ -61,7 +64,7 @@ The `WriteString` method computes the hash of a string without additional alloca
 
 ### Consistent Hashing
 
-The [consistent](https://pkg.go.dev/github.com/xmidt-org/medley/consistent) package implements simple consistent hashing. A hash `Ring` is built using a `Builder`.
+The [consistent](https://pkg.go.dev/github.com/rdkcentral/medley/consistent) package implements simple consistent hashing. A hash `Ring` is built using a `Builder`.
 
 ```golang
 // First, create a ring using the desired configuration

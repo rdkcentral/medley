@@ -11,8 +11,8 @@ import (
 	"sort"
 	"testing"
 
+	"github.com/rdkcentral/medley"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/medley"
 )
 
 type testService struct {
