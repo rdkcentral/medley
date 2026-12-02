@@ -7,7 +7,7 @@ import (
 	"iter"
 	"strconv"
 
-	"github.com/xmidt-org/medley"
+	"github.com/rdkcentral/medley"
 )
 
 const (

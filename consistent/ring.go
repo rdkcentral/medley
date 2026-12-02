@@ -4,7 +4,7 @@
 package consistent
 
 import (
-	"github.com/xmidt-org/medley"
+	"github.com/rdkcentral/medley"
 )
 
 // Ring is a 64-bit hash ring used for consistent hashing.

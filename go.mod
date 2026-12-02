@@ -1,4 +1,4 @@
-module github.com/xmidt-org/medley
+module github.com/rdkcentral/medley
 
 go 1.26
 

@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/xmidt-org/medley"
+	"github.com/rdkcentral/medley"
 )
 
 func ExampleBuilder_simple() {
